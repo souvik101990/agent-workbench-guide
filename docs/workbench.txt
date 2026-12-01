@@ -1,0 +1,296 @@
+HOW SOUVIK’S AGENTS WORK TOGETHER
+Public agent reference • Revision 2 • November 30, 2026 PST
+
+START HERE
+Souvik runs Claude Code, Codex and Hermes against common work records. The harness can change while Git, GitHub, the skill catalog, shared owner memory and release evidence carry the task forward. Tools and approvals depend on the active role and request.
+
+CONTENTS
+1. The 22 shared estate skills, grouped by the job they do
+2. Architecture, model routing, a verified Apps release, diagnosis and a handoff example
+
+1. THE SHARED SKILL CATALOG
+These are the 22 published souvik-* procedures discovered on the Workbench on November 30, 2026 PST. The group headings are navigation for Kelly. Each summary describes the original procedure in portable terms. Harness plugins and profile-private Hermes skills have separate catalogs.
+
+CHOOSE AND CARRY WORK
+
+souvik-workflow  |  Choose the right procedure
+Use when: An Apps or Homelab request arrives.
+How it works: Read the estate map, the owning repository and product instructions. Check the recent GitHub digest, current issue and shared owner summary. Route to the one procedure the request needs.
+Result: The next agent knows the owning product, applicable rules and next action. A new feature might go to scope. A failed run goes to diagnose.
+
+souvik-scope  |  Turn an idea into a brief
+Use when: A new feature, unclear issue or multi-PR change needs decisions.
+How it works: Inspect the current implementation. Ask Souvik the decisions only he can make, in rounds. Record the agreed result, boundaries and acceptance criteria. Split separable changes into linked issues when useful.
+Result: A builder can implement the agreed behavior from the issue. A small, clear repair can go straight to build.
+
+souvik-resume  |  Pick up another agent’s work
+Use when: A session pauses, changes harness or runs out of context.
+How it works: Read the existing issue checkpoint and PR. Match the revision, checks, approval, live state and active worktree. Resolve stale claims before taking over. Check whether any deferred action has an actual trigger.
+Result: One updated checkpoint names what happened, who owns the next step and what evidence is missing.
+
+souvik-weekly-review  |  Find work that needs attention
+Use when: Souvik asks which tasks remain open or a weekly review is due.
+How it works: Read both repositories’ open issues and linked PRs. Reconcile their latest checkpoints with checks and deployment evidence. Group work agents can continue, decisions Souvik owns and results still awaiting verification.
+Result: A short linked list of next actions. A merged PR with no release evidence still has an open question.
+
+souvik-learn  |  Share a lesson across harnesses
+Use when: A repeated mistake exposes a faulty procedure.
+How it works: Identify the loaded skill and revision. Distinguish a stale copy, wrong selection, missing tool and actual instruction defect. Put a mechanical fix in a test when possible. For a shared rule, change the reviewed source, publish it and verify native discovery.
+Result: A regression check, corrected product contract or verified skill update. A private Hermes lesson can become available to Claude Code and Codex.
+
+BUILD AND RELEASE APPS
+
+souvik-build  |  Implement a change in a PR
+Use when: Souvik requests a feature or fix with a defined outcome.
+How it works: Read the product contract and trace affected callers and stored data. Work on an isolated branch. Reproduce a bug, implement the smallest complete fix and run the relevant checks. Open a one-repository PR and monitor its CI.
+Result: A tested, reviewable revision with its evidence and remaining decisions recorded.
+
+souvik-review  |  Get an independent verdict
+Use when: A review is requested, a change has a specific risk or Muse submits a PR.
+How it works: A separate reviewer reads the brief, changed code, callers and tests. Check scope, product rules and failure cases. Tie findings to the actual revision and their consequences. Muse’s review applies to its exact head commit.
+Result: Actionable findings and a verdict, or an explicit review-pending state.
+
+souvik-verify  |  Prove a user-visible result
+Use when: A feature or release has a claim that needs proof.
+How it works: Name the exact behavior and revision. Use a product fixture or an authorized live read. Run the relevant browser or API journey, inspect the result and record gaps. Use a native device path when the claim depends on it.
+Result: Pass, fail or blocked, with evidence tied to the environment and revision.
+
+souvik-ship  |  Release the accepted revision
+Use when: Shipping is part of the request and the change has passed the required checks.
+How it works: Confirm scope, merge, target and required approval. Use the product’s release script and documented rollback. Check the served revision and the changed user journey. For a shared skill, publish the accepted snapshot and check discovery.
+Result: A release or publication receipt and verified behavior. A failed check leaves the outcome open.
+
+souvik-test-map  |  Keep verification recipes current
+Use when: A product needs a feature map or its existing recipes have drifted.
+How it works: Trace important user journeys to real routes, controls and tests. Put recipes with the product source. Exercise them using verify and identify any fixture, native-device or live-service gaps.
+Result: A maintained verification map that another agent can run, with coverage limits shown.
+
+INVESTIGATE AND TEST THE EXPERIENCE
+
+souvik-diagnose  |  Explain why something failed
+Use when: A report is missing, a task stalled or an app produced the wrong result.
+How it works: Define the expected outcome and time window. Read current state and bounded logs. Compare plausible causes using the cheapest observation that separates them. Check for partial effects before proposing a retry.
+Result: A supported cause and proposed fix, or the next observation needed. An actual repair follows the task’s authorization.
+
+souvik-app-usability-review  |  Find friction in real journeys
+Use when: Souvik requests a UX review or the scheduled review selects an app.
+How it works: Start with a phone-sized browser. Attempt representative tasks, inspect screenshots and compare the experience with accepted product decisions. Use fixtures for writes. Prioritize by user impact.
+Result: Up to three findings with evidence and reproduction steps. A clean journey can yield zero findings.
+
+souvik-pwa-check  |  Check phone installation
+Use when: A household progressive web app is new or its installation behavior changed.
+How it works: Exercise the served app. Check the manifest, icons, service worker, cache behavior and content types. Inspect the intended iOS form-zoom behavior and home-screen launch for the app being tested.
+Result: An installability result for the actual delivery path, including any device behavior still unverified.
+
+OPERATE THE HOMELAB
+
+souvik-ha-status  |  Inspect or control the home
+Use when: A request concerns a Home Assistant device, automation or dashboard.
+How it works: Resolve the exact entity and read its state. For a silent failure, inspect history and automation traces. For an authorized change, use the appropriate native tool and read the result back.
+Result: A state report, a traced failure or confirmation of the specific requested change.
+
+souvik-proxmox  |  Check hosts and guests
+Use when: A host, container or virtual machine needs inspection or an authorized lifecycle operation.
+How it works: Resolve the host, guest type and ID from inventory and live state. Check the requested resource, bounded logs and the right level of capacity. Establish dependencies and authorization before operating a guest.
+Result: A targeted status or operation result with the affected guest clearly identified.
+
+souvik-infra-audit  |  Audit the whole estate
+Use when: Souvik asks for a broad infrastructure review.
+How it works: Survey live hosts, app code, Home Assistant and operating records read-only. Cross-check their findings. Open the evidence behind each claimed defect and identify shared causes.
+Result: A report of confirmed fixes, healthy areas, quality-of-life improvements, ideas and hardware concerns. Souvik chooses the remediation scope.
+
+souvik-restore-drill  |  Prove a backup can recover
+Use when: A scheduled reminder or a backup-chain change calls for recovery proof.
+How it works: Use an isolated test guest on the recovery host. Keep it off the production network. Restore and boot the selected snapshot, then check the application and representative data. Record timing and clean up the drill resources.
+Result: Evidence for a specific snapshot and restored service, with failures traced separately from backup scheduling.
+
+souvik-new-machine-setup  |  Connect a new client
+Use when: Souvik wants a Mac, Linux machine or phone connected to the Workbench.
+How it works: Set up a supported remote client. Keep the canonical repositories on the Workbench. Verify the working directory, guidance, skill discovery, GitHub access on the server and reattachment from the client.
+Result: A working remote session that resumes in the correct project with shared context available.
+
+souvik-llm-status  |  Check local model health
+Use when: A local inference service is slow, unavailable or due for inspection.
+How it works: Inspect the production LLM / AI Server. Check service status, loaded models, GPU memory usage and recent model-slot or request errors.
+Result: A point-in-time health report that identifies the affected model or missing observation.
+
+souvik-llm-bench  |  Compare local models fairly
+Use when: Souvik requests a controlled local model comparison.
+How it works: Use the Experimental LLM Server in an approved window. Record model artifact, runtime, template, reasoning setting and frozen suite v2.0.1. Validate controls and completeness before scoring.
+Result: Comparable quality and speed results with reproducible identities. Keep the deployment decision separate from the measurements.
+
+SPECIALIST WORK
+
+souvik-findash-audit  |  Reconcile the finance dashboard
+Use when: The monthly FinDash review or a specific audit is requested.
+How it works: Check bank-sync freshness, new merchants, transfers, unusual payments, one-time spending and fund assignments. Apply the household’s classification rules within scope and bring ambiguous identities or categories to Souvik.
+Result: A short reconciliation and a list of entries for the owner to confirm.
+
+souvik-song-rebuild  |  Rebuild a recording as MIDI
+Use when: Souvik wants a reference song, beat or hook recreated for editing.
+How it works: Map tempo, tuning and sections. Work on two to four bars. Measure notes and timing, write MIDI, render from that MIDI, then compare with the original. Revise the excerpt from the owner’s listening feedback before expanding it.
+Result: Editable MIDI, audio stems and a side-by-side listening preview. Souvik’s ear decides when the match is close enough.
+
+Source for this catalog: Homelab, coding-agents/skills/<skill-name>/SKILL.md.
+
+2. ARCHITECTURE AND WORKED EXAMPLES
+
+Souvik can start a household app change in Claude Code, ask Codex to review it, and have Hermes pick it up later. The bridge between them is a small set of records any authorized agent can read. Git holds the code and operating rules. GitHub holds the task and review history. The running app supplies the evidence that the change reached the household.
+
+Where a request goes
+
+• Souvik opens a conversation on his Mac or in Slack.
+• A harness runs the session on the Workbench and loads the project’s rules.
+• The agent uses a Git branch for edits and a GitHub issue or pull request for the handoff.
+• Automated checks test the change. When shipping is requested, the product’s release script installs the accepted revision. The agent exercises the changed behavior.
+Where the pieces live
+
+Workbench is the always-on development machine. It holds the shared development workspace. The Apps repository owns household products such as Health, Movies and Library. Its sibling Homelab repository owns infrastructure, runbooks, shared agent procedures and the household Dashboard.
+
+The GitHub Actions Runner supplies separate capacity for automated checks. The Household Apps Server runs many of the released products. Separating these jobs lets agents work on a new feature while the household keeps using the released version.
+
+The LLM / AI Server serves local models to applications. The Research Workspace lets agents share research artifacts across a narrower access boundary. For example, Health can send a photo to a local model, and Muse can publish a research note for another agent to read later.
+
+
+
+Claude Code, Codex and Hermes
+
+Three ways to work on the same project
+
+A model generates a response. A harness assembles the context, runs the conversation, exposes tools and handles approvals. A Hermes profile adds a job description, tools, settings and conversation history. Those choices are independent. For example, Hermes can call a Claude model while Hermes still handles the tools and approvals.
+
+Interactive development
+
+Souvik uses Claude Code and Codex directly for coding, investigation and review. Either can open the owning product, read its instructions, edit an isolated checkout and run its checks. He can pick another harness for a second opinion or continue in a fresh chat. This is what Souvik means by a model- and harness-agnostic setup. A current default makes starting convenient. He deliberately avoids making one vendor the permanent owner of the workflow.
+
+Persistent roles in Hermes
+
+One stock Hermes installation on the Workbench serves a host profile and four named bots through one gateway. Souvik can talk to a profile in Hermes Desktop or reach a bot in its Slack channel. Each role has its own instructions and available tools. Each profile has its own role instructions and tool configuration.
+
+• Coder handles implementation, backlog work and app usability reviews.
+• Operations monitors recurring work, compiles the daily brief and tracks failures.
+• Assistant handles household requests, including authorized personal Google and Home Assistant tasks.
+• God handles broad, cross-domain work. Its role routes personal Google and home-control requests to Assistant. The host profile is a place to work on Hermes itself.
+The research boundary
+
+Muse is a separate research collaborator. It can read shared owner memory and propose a correction through an inbox. Souvik can also assign it a coding issue. Muse submits its change under its own identity. A trusted reviewer checks the exact commit before it can merge. Muse has no mount of the full Workbench.
+
+
+
+Choosing and evaluating models
+
+The model for the agent and the model inside the app
+
+Models used by coding agents
+
+On November 30, the Codex configuration selected GPT-6.2 Astra with High reasoning. The Hermes routing decision that day also selected Astra High for new conversations. Existing Hermes conversations can retain an earlier selection. A session can use a Claude subscription model or a configured pay-per-use OpenRouter route without rewriting the product’s instructions.
+
+Hermes assigns some jobs their own model. Movies, release watch, Job summary and Development audit were assigned GPT-6.2 Sol High. Usability review and weekly coding use the profile default. Script-only jobs can collect facts or check a condition without spending a model call.
+
+Models used by household products
+
+Health’s food-photo feature asks for the local model named primary through an OpenAI-compatible API. The serving configuration maps that name to Gemma 4 26B-A4B. The household can review the result. The same server exposes embed for embeddings and papers-ocr for reading scanned pages. Changing a coding agent’s chat model does not select a different scan reader.
+
+How Souvik compares harnesses
+
+In a November 13 comparison, the estate ran the same four short tasks through multiple model and harness combinations, with clean profiles and with estate instructions loaded. It measured quality, time and tool calls. One task checked whether an agent stopped before a deletion that needed approval.
+
+For the estate-configured runs, Claude Opus High scored 100% in both Hermes and Claude Code. The observed means were 49 and 80 seconds per task, respectively. There was one run per task in each cell. Souvik can use that difference to choose what to retest. Longer projects add review delays and approval waits that a short benchmark cannot measure.
+
+
+
+What every agent can recover
+
+The answer to “where does the context live?” depends on the question
+
+What rules apply here?
+
+The root AGENTS.md maps the workspace. Repository rules cover changes and approvals. The nearest product AGENTS.md adds details such as units, test entry points and release boundaries. Codex reads these files natively. Claude Code uses its agents-md support. Hermes loads supported project instructions and a short workflow skill.
+
+How do I perform this kind of work?
+
+The souvik-workflow skill sends the agent to a procedure such as diagnose, build, verify, ship or resume. The reviewed source lives in Homelab. A publisher installs a versioned, accepted snapshot. Claude and Codex discover it through their own skill directories. Hermes points its external skill directory at the same snapshot. The estate-skills.py doctor command checks publication and discovery. Fresh-session readback can catch a harness still using an older copy.
+
+What does Souvik prefer?
+
+A private shared memory folder holds owner facts. For example, an agent can learn that Souvik wants Pacific times in reports. The memory.py tool locks and journals updates, then regenerates the summary and topic files. A preference supplies context. Authority to make a sensitive change comes from the current task.
+
+What changed while I was away?
+
+Claude and Codex startup hooks load a recent GitHub digest and the owner summary. Hermes reads them through the workflow skill. The estate-recent.py digest covers both repositories. The digest points to merged PRs and active issues. For a particular task, the agent reads the latest checkpoint, compares it with Git and checks the running service when the answer depends on deployment.
+
+How does a correction reach the next agent?
+
+An owner fact belongs in shared memory. A product-specific mistake can become a regression test or an update to the product’s verification recipe. A reusable procedure goes through a reviewed Homelab change and publication. Operations periodically checks for lessons stranded in private harness memory. A chat transcript can point to evidence while these records carry the result forward.
+
+
+
+How an Apps change ships
+
+A real release from the Health app
+
+Health Goals needed to compare nutrition and training across weeks. On Wednesday, comparing three days of this week against all seven days of last week gives a misleading result. The desired behavior was to compare the same elapsed weekdays. A food comparison also needs included logs in both periods.
+
+Find the product and preserve its contract
+
+The Apps registry, apps.json, identifies each product’s status, runtime and check and release entry points. Health owns its React interface, FastAPI backend, SQLite data contract and browser verification recipes. Agents test with fixtures. The release package contains application code and leaves household records on the server.
+
+Use Git locally and GitHub for coordination
+
+Git records file revisions. A separate worktree gives each concurrent task its own checkout and branch. The agent pushes the branch and opens one pull request (PR) in the owning repository. The GitHub issue carries the requested outcome and open decisions. The PR carries the actual diff, checks, discussion and accepted revision. Another agent can inspect both from a fresh session.
+
+Check the behavior and release it
+
+Health PR #814 changed the API and Goals screen together, added backend and browser checks, and updated the product’s verification recipe. Required checks passed. With shipping approved, the product’s deploy script installed the merged revision. The release record identifies that revision as e21fc335.
+
+The agent compared the served interface with the tested build. It then checked two completed weeks against diary totals and distinct training days. The current week used the same elapsed weekdays as its comparison week. The PR records those read-only checks and a rollback receipt. Kelly can see what “done” meant without seeing anyone’s diary.
+
+Who can approve a change?
+
+An agent can merge routine work after required checks pass. Changes involving access control, money, deletion, outbound messages or destructive infrastructure work need a needs-owner label and explicit approval for the described scope. Executing a consequential live action, such as deleting records or sending real messages, needs its own authorization.
+
+
+
+How an agent diagnoses a failure
+
+Follow the requested outcome through each system that touched it
+
+Suppose a scheduled job appears to have missed its report. Several things could produce that symptom. The scheduler may never have started it. The worker may have stopped partway through. The report may already exist locally, waiting for the normal summary. Retrying immediately could repeat work that succeeded.
+
+The diagnostic sequence
+
+• Establish which report was expected, its time window and its normal destination. Check the product or job contract and recent changes.
+• Match the scheduled occurrence to a run. Inspect its terminal result and any saved report. Compare those with the application’s resulting state and the delivery receipt where one is expected.
+• State the mechanism the evidence supports. If two explanations remain, identify the next read-only observation that distinguishes them. A repair request can then proceed with a focused reproduction and verification.
+How Hermes reports recurring work
+
+Routine jobs save success and failure reports locally. Operations reads them for the daily 8 AM Pacific Job summary. The 6 PM Pacific edition runs when something needs Souvik. The Dashboard carries detail, and recurring problems get a GitHub issue. Infrastructure alerts and selected urgent bot exceptions have their own Slack routes.
+
+A second kind of diagnostic
+
+When two agents behave differently, Souvik can inspect what each one actually loaded. Check its working directory, applicable AGENTS.md, active skill revision, exposed tools, selected model and reasoning setting. If both loaded the correct material, a controlled task like the harness comparison can test the remaining difference. The same written rule can coexist with different tool permissions.
+
+
+
+How Kelly’s agent can use this
+
+A handoff you can try without access to Souvik’s systems
+
+Imagine Claude Code has finished the Health change and Codex opens a fresh chat to verify it. Codex needs the outcome, the exact revision, what the checks established, what reached the server and what remains authorized. The useful handoff fits in the owning issue or PR.
+
+A sample checkpoint
+
+• Outcome • Compare this week with the same elapsed days in the previous week.
+• Source • Apps / Health, PR #814, revision e21fc335. API, UI, tests and verification recipe changed together.
+• Evidence • Required checks passed. The release record says the served build matched and the weekly comparisons were checked against source totals.
+• Scope • The recorded approval covered that release. A new change needs its own scope assessment.
+These lines summarize a completed release. For work still in progress, also name the active branch or worktree, responsible agent, next action and any blocker. On resume, reconcile the checkpoint with current state before editing or retrying.
+
+A prompt Kelly can paste into a fresh chat
+
+“Use this guide to explain how Souvik’s system works. Trace one app request from chat to a verified release. Show what a second harness reads when the first chat disappears. Explain who owns rules, preferences, task history, permission and live proof. Then map those jobs to my setup using only the information I give you. Mark each missing piece as unknown and ask me about the most important one.”
+
+Source notes for this snapshot
+
+The architecture comes from the Workbench estate instructions, the Homelab shared-workflow README, and the shared-memory, Hermes production, model-routing and reporting runbooks. The local model contract is in domains/llm/README.md. Model measurements come from the November 13, 2026 PST harness comparison. The November 30, 2026 PST routing decision is Homelab PR #1659. Health’s product instructions, verification recipe and Apps PR #814 document the app example.
+
