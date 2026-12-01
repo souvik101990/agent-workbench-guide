@@ -1,0 +1,386 @@
+{
+  "as_of": "November 30, 2026 PST",
+  "skills": [
+    {
+      "id": "workflow",
+      "name": "souvik-workflow",
+      "group": "Choose and carry work",
+      "title": "Choose the right procedure",
+      "when": "An Apps or Homelab request arrives.",
+      "how": "Read the estate map, the owning repository and product instructions. Check the recent GitHub digest, current issue and shared owner summary. Route to the one procedure the request needs.",
+      "result": "The next agent knows the owning product, applicable rules and next action. A new feature might go to scope. A failed run goes to diagnose."
+    },
+    {
+      "id": "scope",
+      "name": "souvik-scope",
+      "group": "Choose and carry work",
+      "title": "Turn an idea into a brief",
+      "when": "A new feature, unclear issue or multi-PR change needs decisions.",
+      "how": "Inspect the current implementation. Ask Souvik the decisions only he can make, in rounds. Record the agreed result, boundaries and acceptance criteria. Split separable changes into linked issues when useful.",
+      "result": "A builder can implement the agreed behavior from the issue. A small, clear repair can go straight to build."
+    },
+    {
+      "id": "resume",
+      "name": "souvik-resume",
+      "group": "Choose and carry work",
+      "title": "Pick up another agent’s work",
+      "when": "A session pauses, changes harness or runs out of context.",
+      "how": "Read the existing issue checkpoint and PR. Match the revision, checks, approval, live state and active worktree. Resolve stale claims before taking over. Check whether any deferred action has an actual trigger.",
+      "result": "One updated checkpoint names what happened, who owns the next step and what evidence is missing."
+    },
+    {
+      "id": "weekly-review",
+      "name": "souvik-weekly-review",
+      "group": "Choose and carry work",
+      "title": "Find work that needs attention",
+      "when": "Souvik asks which tasks remain open or a weekly review is due.",
+      "how": "Read both repositories’ open issues and linked PRs. Reconcile their latest checkpoints with checks and deployment evidence. Group work agents can continue, decisions Souvik owns and results still awaiting verification.",
+      "result": "A short linked list of next actions. A merged PR with no release evidence still has an open question."
+    },
+    {
+      "id": "learn",
+      "name": "souvik-learn",
+      "group": "Choose and carry work",
+      "title": "Share a lesson across harnesses",
+      "when": "A repeated mistake exposes a faulty procedure.",
+      "how": "Identify the loaded skill and revision. Distinguish a stale copy, wrong selection, missing tool and actual instruction defect. Put a mechanical fix in a test when possible. For a shared rule, change the reviewed source, publish it and verify native discovery.",
+      "result": "A regression check, corrected product contract or verified skill update. A private Hermes lesson can become available to Claude Code and Codex."
+    },
+    {
+      "id": "build",
+      "name": "souvik-build",
+      "group": "Build and release apps",
+      "title": "Implement a change in a PR",
+      "when": "Souvik requests a feature or fix with a defined outcome.",
+      "how": "Read the product contract and trace affected callers and stored data. Work on an isolated branch. Reproduce a bug, implement the smallest complete fix and run the relevant checks. Open a one-repository PR and monitor its CI.",
+      "result": "A tested, reviewable revision with its evidence and remaining decisions recorded."
+    },
+    {
+      "id": "review",
+      "name": "souvik-review",
+      "group": "Build and release apps",
+      "title": "Get an independent verdict",
+      "when": "A review is requested, a change has a specific risk or Muse submits a PR.",
+      "how": "A separate reviewer reads the brief, changed code, callers and tests. Check scope, product rules and failure cases. Tie findings to the actual revision and their consequences. Muse’s review applies to its exact head commit.",
+      "result": "Actionable findings and a verdict, or an explicit review-pending state."
+    },
+    {
+      "id": "verify",
+      "name": "souvik-verify",
+      "group": "Build and release apps",
+      "title": "Prove a user-visible result",
+      "when": "A feature or release has a claim that needs proof.",
+      "how": "Name the exact behavior and revision. Use a product fixture or an authorized live read. Run the relevant browser or API journey, inspect the result and record gaps. Use a native device path when the claim depends on it.",
+      "result": "Pass, fail or blocked, with evidence tied to the environment and revision."
+    },
+    {
+      "id": "ship",
+      "name": "souvik-ship",
+      "group": "Build and release apps",
+      "title": "Release the accepted revision",
+      "when": "Shipping is part of the request and the change has passed the required checks.",
+      "how": "Confirm scope, merge, target and required approval. Use the product’s release script and documented rollback. Check the served revision and the changed user journey. For a shared skill, publish the accepted snapshot and check discovery.",
+      "result": "A release or publication receipt and verified behavior. A failed check leaves the outcome open."
+    },
+    {
+      "id": "test-map",
+      "name": "souvik-test-map",
+      "group": "Build and release apps",
+      "title": "Keep verification recipes current",
+      "when": "A product needs a feature map or its existing recipes have drifted.",
+      "how": "Trace important user journeys to real routes, controls and tests. Put recipes with the product source. Exercise them using verify and identify any fixture, native-device or live-service gaps.",
+      "result": "A maintained verification map that another agent can run, with coverage limits shown."
+    },
+    {
+      "id": "diagnose",
+      "name": "souvik-diagnose",
+      "group": "Investigate and test the experience",
+      "title": "Explain why something failed",
+      "when": "A report is missing, a task stalled or an app produced the wrong result.",
+      "how": "Define the expected outcome and time window. Read current state and bounded logs. Compare plausible causes using the cheapest observation that separates them. Check for partial effects before proposing a retry.",
+      "result": "A supported cause and proposed fix, or the next observation needed. An actual repair follows the task’s authorization."
+    },
+    {
+      "id": "app-usability-review",
+      "name": "souvik-app-usability-review",
+      "group": "Investigate and test the experience",
+      "title": "Find friction in real journeys",
+      "when": "Souvik requests a UX review or the scheduled review selects an app.",
+      "how": "Start with a phone-sized browser. Attempt representative tasks, inspect screenshots and compare the experience with accepted product decisions. Use fixtures for writes. Prioritize by user impact.",
+      "result": "Up to three findings with evidence and reproduction steps. A clean journey can yield zero findings."
+    },
+    {
+      "id": "pwa-check",
+      "name": "souvik-pwa-check",
+      "group": "Investigate and test the experience",
+      "title": "Check phone installation",
+      "when": "A household progressive web app is new or its installation behavior changed.",
+      "how": "Exercise the served app. Check the manifest, icons, service worker, cache behavior and content types. Inspect the intended iOS form-zoom behavior and home-screen launch for the app being tested.",
+      "result": "An installability result for the actual delivery path, including any device behavior still unverified."
+    },
+    {
+      "id": "ha-status",
+      "name": "souvik-ha-status",
+      "group": "Operate the homelab",
+      "title": "Inspect or control the home",
+      "when": "A request concerns a Home Assistant device, automation or dashboard.",
+      "how": "Resolve the exact entity and read its state. For a silent failure, inspect history and automation traces. For an authorized change, use the appropriate native tool and read the result back.",
+      "result": "A state report, a traced failure or confirmation of the specific requested change."
+    },
+    {
+      "id": "proxmox",
+      "name": "souvik-proxmox",
+      "group": "Operate the homelab",
+      "title": "Check hosts and guests",
+      "when": "A host, container or virtual machine needs inspection or an authorized lifecycle operation.",
+      "how": "Resolve the host, guest type and ID from inventory and live state. Check the requested resource, bounded logs and the right level of capacity. Establish dependencies and authorization before operating a guest.",
+      "result": "A targeted status or operation result with the affected guest clearly identified."
+    },
+    {
+      "id": "infra-audit",
+      "name": "souvik-infra-audit",
+      "group": "Operate the homelab",
+      "title": "Audit the whole estate",
+      "when": "Souvik asks for a broad infrastructure review.",
+      "how": "Survey live hosts, app code, Home Assistant and operating records read-only. Cross-check their findings. Open the evidence behind each claimed defect and identify shared causes.",
+      "result": "A report of confirmed fixes, healthy areas, quality-of-life improvements, ideas and hardware concerns. Souvik chooses the remediation scope."
+    },
+    {
+      "id": "restore-drill",
+      "name": "souvik-restore-drill",
+      "group": "Operate the homelab",
+      "title": "Prove a backup can recover",
+      "when": "A scheduled reminder or a backup-chain change calls for recovery proof.",
+      "how": "Use an isolated test guest on the recovery host. Keep it off the production network. Restore and boot the selected snapshot, then check the application and representative data. Record timing and clean up the drill resources.",
+      "result": "Evidence for a specific snapshot and restored service, with failures traced separately from backup scheduling."
+    },
+    {
+      "id": "new-machine-setup",
+      "name": "souvik-new-machine-setup",
+      "group": "Operate the homelab",
+      "title": "Connect a new client",
+      "when": "Souvik wants a Mac, Linux machine or phone connected to the Workbench.",
+      "how": "Set up a supported remote client. Keep the canonical repositories on the Workbench. Verify the working directory, guidance, skill discovery, GitHub access on the server and reattachment from the client.",
+      "result": "A working remote session that resumes in the correct project with shared context available."
+    },
+    {
+      "id": "llm-status",
+      "name": "souvik-llm-status",
+      "group": "Operate the homelab",
+      "title": "Check local model health",
+      "when": "A local inference service is slow, unavailable or due for inspection.",
+      "how": "Inspect the production LLM / AI Server. Check service status, loaded models, GPU memory usage and recent model-slot or request errors.",
+      "result": "A point-in-time health report that identifies the affected model or missing observation."
+    },
+    {
+      "id": "llm-bench",
+      "name": "souvik-llm-bench",
+      "group": "Operate the homelab",
+      "title": "Compare local models fairly",
+      "when": "Souvik requests a controlled local model comparison.",
+      "how": "Use the Experimental LLM Server in an approved window. Record model artifact, runtime, template, reasoning setting and frozen suite v2.0.1. Validate controls and completeness before scoring.",
+      "result": "Comparable quality and speed results with reproducible identities. Keep the deployment decision separate from the measurements."
+    },
+    {
+      "id": "findash-audit",
+      "name": "souvik-findash-audit",
+      "group": "Specialist work",
+      "title": "Reconcile the finance dashboard",
+      "when": "The monthly FinDash review or a specific audit is requested.",
+      "how": "Check bank-sync freshness, new merchants, transfers, unusual payments, one-time spending and fund assignments. Apply the household’s classification rules within scope and bring ambiguous identities or categories to Souvik.",
+      "result": "A short reconciliation and a list of entries for the owner to confirm."
+    },
+    {
+      "id": "song-rebuild",
+      "name": "souvik-song-rebuild",
+      "group": "Specialist work",
+      "title": "Rebuild a recording as MIDI",
+      "when": "Souvik wants a reference song, beat or hook recreated for editing.",
+      "how": "Map tempo, tuning and sections. Work on two to four bars. Measure notes and timing, write MIDI, render from that MIDI, then compare with the original. Revise the excerpt from the owner’s listening feedback before expanding it.",
+      "result": "Editable MIDI, audio stems and a side-by-side listening preview. Souvik’s ear decides when the match is close enough."
+    }
+  ],
+  "apps": [
+    {
+      "name": "Bangla",
+      "group": "Learning",
+      "summary": "Learn Bengali with a private course, practice and saved progress.",
+      "contract": "A learner’s progress belongs to the running product. The course and its checks live with the source."
+    },
+    {
+      "name": "Keys & Beats",
+      "group": "Learning",
+      "summary": "Practice music in a lesson panel alongside Ableton Live.",
+      "contract": "A browser journey can prove the lesson flow. Hardware-dependent claims need a separate device check."
+    },
+    {
+      "name": "FinDash",
+      "group": "Household",
+      "summary": "Review spending, accounts, projections and goals.",
+      "contract": "Financial calculations follow the product’s own rules. The monthly audit flags uncertain classifications for the owner."
+    },
+    {
+      "name": "Health",
+      "group": "Household",
+      "summary": "Log food and training, then compare progress in Goals.",
+      "contract": "A product fixture can reproduce a weekly comparison. The release record ties the result to a served revision."
+    },
+    {
+      "name": "Helm",
+      "group": "Household",
+      "summary": "Operate a household dashboard backed by Home Assistant.",
+      "contract": "Owner and guest views use the same source. A shared deployment needs evidence for both audiences."
+    },
+    {
+      "name": "Papers",
+      "group": "Household",
+      "summary": "Organize household documents, read scans and retrieve records.",
+      "contract": "A local OCR model reads scans. Restoring the actual documents is part of recovery proof."
+    },
+    {
+      "name": "Wedding",
+      "group": "Household",
+      "summary": "Preserve guestbook messages and media from the event.",
+      "contract": "Guestbook content is live state. Source and release packages contain the application."
+    },
+    {
+      "name": "Library",
+      "group": "Media",
+      "summary": "Catalog books and track each reader’s progress.",
+      "contract": "The catalog keeps reading state. It has its own user journeys and verification recipes."
+    },
+    {
+      "name": "Media Control",
+      "group": "Media",
+      "summary": "Manage requests, discovery and activity across media services.",
+      "contract": "The product joins multiple systems. A useful check follows the request through the connected service."
+    },
+    {
+      "name": "Movies",
+      "group": "Media",
+      "summary": "Maintain a shared film ledger and sync selected movie data.",
+      "contract": "A scheduled wake, a completed sync and a saved report each have separate evidence."
+    },
+    {
+      "name": "Narrator",
+      "group": "Media",
+      "summary": "Request an audiobook and follow it through acquisition.",
+      "contract": "The product’s completion condition is a verified audiobook arriving in the library."
+    }
+  ],
+  "actors": [
+    {
+      "name": "Claude Code",
+      "role": "Interactive harness",
+      "does": "Souvik opens the owning project to code, diagnose or review. A startup hook supplies recent changes and the owner summary.",
+      "reads": "Repository instructions, published skills and the current issue or PR.",
+      "example": "Review a change in a fresh session and tie each finding to the revision reviewed."
+    },
+    {
+      "name": "Codex",
+      "role": "Interactive harness",
+      "does": "Souvik works directly in the project with terminal, editing and verification tools. Codex discovers the common AGENTS.md instructions and skill catalog.",
+      "reads": "The same published procedures, Git state and latest checkpoint.",
+      "example": "Resume an Apps change and prove its outcome against the running product."
+    },
+    {
+      "name": "Hermes",
+      "role": "Persistent harness",
+      "does": "One Workbench gateway serves a host profile and four bots. Coder handles development, Operations tracks recurring work, Assistant handles household requests, and God handles work across domains.",
+      "reads": "The workflow skill loads recent changes and shared owner facts. Profile tools and permissions vary.",
+      "example": "Operations collects saved job reports for the daily 8 AM Pacific brief."
+    }
+  ],
+  "routes": {
+    "Health release": [
+      [
+        "Request",
+        "Compare fair weeks",
+        "Compare Monday through Wednesday with the same three weekdays in the prior week.",
+        "Issue or product brief",
+        "scope"
+      ],
+      [
+        "Implementation",
+        "Change the owning app",
+        "Health PR #814 changed the Goals interface, API, verification recipe and tests together.",
+        "Pull request and test results",
+        "build"
+      ],
+      [
+        "Release",
+        "Install the accepted build",
+        "The release record identifies the accepted commit as e21fc335 and the Household Apps Server as the target.",
+        "Release receipt",
+        "ship"
+      ],
+      [
+        "Proof",
+        "Check the household result",
+        "Read-only checks matched two completed weeks against diary totals and distinct training days. The current week used matching elapsed weekdays.",
+        "Verified PR checkpoint",
+        "verify"
+      ]
+    ],
+    "Missing job report": [
+      [
+        "Expectation",
+        "Find the expected destination",
+        "Illustrative case. Establish when the Movies job was due and whether the outcome should appear in a local report or a summary.",
+        "Schedule and job contract",
+        "diagnose"
+      ],
+      [
+        "Execution",
+        "Find the terminal result",
+        "Match that occurrence to a run and inspect completion or partial effects before considering a retry.",
+        "Run result and application state",
+        "diagnose"
+      ],
+      [
+        "Delivery",
+        "Read the saved report",
+        "A completed local report can be correct. Operations usually includes it in the next scheduled brief.",
+        "Local report and summary receipt",
+        "verify"
+      ],
+      [
+        "Handoff",
+        "Record what remains",
+        "Write the supported cause and the next action in the owning issue. Ask for a repair only if the evidence calls for one.",
+        "Issue checkpoint",
+        "resume"
+      ]
+    ],
+    "Switch harnesses": [
+      [
+        "Claude Code",
+        "Leave one checkpoint",
+        "Illustrative handoff. Record the outcome, branch, revision, checks and next action in the owning issue.",
+        "Issue or PR checkpoint",
+        "resume"
+      ],
+      [
+        "Codex",
+        "Reconstruct the task",
+        "Read the owner summary, product instructions, latest checkpoint and changes merged since the prior session.",
+        "Shared context and Git",
+        "workflow"
+      ],
+      [
+        "Codex",
+        "Test the claim",
+        "Match the current code to the checkpoint and run the affected journey. Record observed output and its limits.",
+        "Revision-specific evidence",
+        "verify"
+      ],
+      [
+        "Hermes",
+        "Collect the result",
+        "On a later review, reconcile issue, PR and release evidence and surface decisions the owner still needs to make.",
+        "Weekly review",
+        "weekly-review"
+      ]
+    ]
+  }
+}
